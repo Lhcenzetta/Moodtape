@@ -33,3 +33,19 @@ SELECT * FROM morceaux ORDER BY DESC LIMIT 5;
 SELECT * FROM morceaux ORDER BY duree LIMIT 3;
 
 SELECT * FROM morceaux ORDER BY genre, title;
+
+SELECT * FROM morceaux ORDER BY annee_sortie DESC LIMIT 10;
+
+-- Niveau 4 — Calculer -- 
+
+SELECT count(*) FROM morceaux;
+
+SELECT AVG(duree), AVG(duree / 60) FROM morceaux;
+
+SELECT MAX(duree) as max_duree, MIN(duree) as min_duree FROM morceaux;
+
+SELECT SUM(nombre_ecoute) as somme_ecoute FROM morceaux;
+
+SELECT SUM(duree / 60) as total_duree FROM morceaux;
+
+SELECT COUNT(*) as morceaux_id_1 FROM morceaux WHERE playlist_id = 1;
