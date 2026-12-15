@@ -23,3 +23,13 @@ SELECT * FROM morceaux WHERE title LIKE '%nuit%';
 SELECT * FROM morceaux WHERE genre IN ('Rai', 'Gnaoua', 'Chaabi');
 
 SELECT * FROM playlists WHERE is_public = TRUE AND mood = 'study';
+
+-- Niveau 3 — Trier et limiter --
+
+SELECT * FROM morceaux ORDER BY DESC;
+
+SELECT * FROM morceaux ORDER BY DESC LIMIT 5;
+
+SELECT * FROM morceaux ORDER BY duree LIMIT 3;
+
+SELECT * FROM morceaux ORDER BY genre, title;
