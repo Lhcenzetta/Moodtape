@@ -61,3 +61,4 @@ SELECT genre, COUNT(*) as nombreGenre FROM morceaux GROUP BY genre HAVING nombre
 
 SELECT playlist_id, COUNT(*) as total_morceaux_par_playlist FROM morceaux GROUP BY playlist_id;
 
+SELECT playlist_id, COUNT(*) as total_morceaux_par_playlist FROM morceaux GROUP BY playlist_id HAVING total_morceaux_par_playlist >= 5;
