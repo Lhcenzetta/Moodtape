@@ -49,3 +49,15 @@ SELECT SUM(nombre_ecoute) as somme_ecoute FROM morceaux;
 SELECT SUM(duree / 60) as total_duree FROM morceaux;
 
 SELECT COUNT(*) as morceaux_id_1 FROM morceaux WHERE playlist_id = 1;
+
+
+-- Niveau 5 — Regrouper -- 
+
+SELECT genre, COUNT(*) as nombre_morceaux FROM morceaux GROUP BY genre;
+
+SELECT artiste, SUM(nombre_ecoute) as total_ecoute_par_artiste FROM morceaux GROUP BY artiste ORDER BY total_ecoute_par_artiste DESC;
+
+SELECT genre, COUNT(*) as nombreGenre FROM morceaux GROUP BY genre HAVING nombreGenre >= 3;
+
+SELECT playlist_id, COUNT(*) as total_morceaux_par_playlist FROM morceaux GROUP BY playlist_id;
+
