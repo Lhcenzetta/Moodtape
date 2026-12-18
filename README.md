@@ -1,5 +1,22 @@
 ## MoodTape Database
+MoodTape est une base de données MySQL pour une application de playlists musicales classées par mood (study, gym, chill, road trip, party). Le projet contient la création des tables, des données de test, des opérations CRUD (ajouter, modifier, supprimer un morceau) et des requêtes SQL de plus en plus difficiles : filtrer, trier, calculer, regrouper et faire des jointures.
 
-Ce projet est une base de données MySQL pour gérer des playlists de musique selon l'humeur : étudier, faire du sport, se détendre, voyager ou faire la fête. Chaque playlist contient des morceaux avec leur titre, leur artiste, leur genre, leur durée et leur nombre d'écoutes. Le projet montre comment créer la base, ajouter des données, les modifier et les interroger avec des requêtes SQL, des plus simples aux plus avancées.
+Une deuxième version, MoodBase, ajoute les utilisateurs et permet à un même morceau d'être dans plusieurs playlists. Pour lancer le projet, exécutez d'abord schema.sql puis seed.sql dans MySQL, ou new-database.sql pour la deuxième version. Les captures d'écran des résultats se trouvent dans le dossier captures.
 
-Le projet a aussi une version améliorée, MoodBase, où chaque playlist appartient à un utilisateur et où un morceau peut se trouver dans plusieurs playlists. Pour l'essayer, exécutez les fichiers SQL dans MySQL en commençant par schema.sql et seed.sql. Les résultats des requêtes sont visibles en images dans le dossier captures.
+    
+## Bonus : jointures (bonus_jointures.sql)
+Morceaux avec le nom et le mood de leur playlist
+Durée totale de chaque playlist
+Playlists vides (LEFT JOIN + HAVING COUNT = 0)
+Nombre de morceaux par mood
+
+
+---
+
+## :camera_with_flash: Captures d'écran
+Les résultats de chaque requête se trouvent dans le dossier [captures/](captures), rangés par niveau :
+
+## Technologies
+### MySQL 8
+SQL : DDL (CREATE, DROP), DML (INSERT, UPDATE, DELETE), requêtes (SELECT, WHERE, ORDER BY, LIMIT, GROUP BY, HAVING, JOIN, LEFT JOIN)
+Modélisation : diagramme entité-relation (ERD), relations 1:N et N:N
